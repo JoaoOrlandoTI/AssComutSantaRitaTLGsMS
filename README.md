@@ -3,7 +3,6 @@
 3
 4
 4
-5
 
 ## NEWS da Associação Comunitária do Bairro Santa Rita TLGs MS
 
