@@ -1,6 +1,5 @@
 
 o
-o
 ## NEWS da Associação Comunitária do Bairro Santa Rita TLGs MS
 BAIRRO SANTA RITA FUNDA ASSOCIAÇÃO COMUNITÁRIA E ELEGE MARIA DO CARMO (Carminha) COMO PRESIDENTE
 24 de novembro de 2026 ... agnaldofn@hotmail.com
